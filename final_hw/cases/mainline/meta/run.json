@@ -1,0 +1,13 @@
+{
+  "ckpt": "artifacts/checkpoints/best_epe_mean.pt",
+  "feat_root": "data/features/parity_2100",
+  "target": "test",
+  "limit": 2000,
+  "preload": true,
+  "samples": 2000,
+  "seq_len": 2,
+  "din": 2100,
+  "rmsnorm_mode": "exact_recip30",
+  "export_json": "final_hw/cases/mainline/export_ir/export.json",
+  "export_dir": "final_hw/cases/mainline/export_ir"
+}

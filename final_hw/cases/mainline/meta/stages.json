@@ -1,0 +1,10 @@
+{
+  "stages": [
+    {
+      "name": "slim_mamba_four_block_chain",
+      "rtl_top": "slim_mamba_streaming_accelerator",
+      "status": "active_mainline",
+      "description": "Main chain4 stateless stream export driven by hw_like_chain4."
+    }
+  ]
+}
